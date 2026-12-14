@@ -1,6 +1,6 @@
 # Instruções para agentes — site único dos concursos
 
-Responda em português do Brasil. Este repositório publica **https://dijaelramos.github.io/concursos/**: a página inicial "Rumo à Aprovação", com um bloco quadrado por concurso, e o app de estudo de cada concurso em `/concursos/<id>/`.
+Responda em português do Brasil. Este repositório publica **https://dijaelteach.github.io/concursos/**: a página inicial "Rumo à Aprovação", com um bloco quadrado por concurso, e o app de estudo de cada concurso em `/concursos/<id>/`.
 
 ## Como o site é montado
 
@@ -31,7 +31,7 @@ Faça na mesma tarefa em que o estudante disser que criou o concurso, junto com 
    - `index.html` tem no topo `<button id="menu" ` (o botão "Meus concursos" entra antes dele);
    - `app.js` tem a linha `padrao.repo = location.pathname.split('/').filter(Boolean)[0] || '';`;
    - `sw.js` define `const VERSAO = '...';`.
-3. **Armazenamento separado.** Todos os apps ficam no mesmo domínio (`dijaelramos.github.io`), então o navegador mistura os dados se os nomes coincidirem:
+3. **Armazenamento separado.** Todos os apps ficam no mesmo domínio (`dijaelteach.github.io`), então o navegador mistura os dados se os nomes coincidirem:
    - **Banco local:** um IndexedDB com nome próprio, `<id>-ouvir` (o Bombeiro usa `cbmpe-ouvir`).
    - **Caches:** prefixo próprio, `<id>-ouvir-shell-`, `<id>-ouvir-dados-v1` e `<id>-ouvir-audio-v1`. Nunca use `shell-`, `dados-v1` nem `audio-v1`: são da PMPE, e o service worker dela apaga os caches `shell-*`.
    - **Limpeza:** no `activate`, apague só os caches com o seu prefixo. Nunca use `localStorage.clear()` nem apague dados de outro concurso.
