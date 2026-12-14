@@ -58,6 +58,8 @@ Os repositórios dos concursos podem ser privados; o `concursos` precisa ser pú
 2. No repositório `concursos`, salve-o em Settings → Secrets and variables → Actions → New repository secret, com o nome **`LEITURA_REPOS`**.
 3. O `montar.py` usa o token automaticamente (variável `GH_TOKEN`); sem ele, só baixa repositórios públicos.
 
+Situação atual: os quatro repositórios dos concursos são privados, na conta `dijaelteach`. O token "Leitura do site" foi criado em 14/12/2026 nessa conta, vale por um ano (até 14/12/2027) e precisa ser renovado antes de vencer. Token vencido ou criado em outra conta faz o passo "Montar o site" falhar, e o site fica parado na última versão publicada.
+
 Os endereços antigos (Pages de cada repositório) param de funcionar quando o repositório fica privado, e o site único é público: o que os apps mostram fica visível para quem tiver o link.
 
 ## Cuidados
